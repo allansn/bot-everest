@@ -2,7 +2,7 @@
   "#GCRULLGP2": {
     "nome": "heenri",
     "cargo": "coLeader",
-    "trofeus": 26
+    "trofeus": 39
   },
   "#PUGCC8Q80": {
     "nome": "■■■■FÉ■■■■",
@@ -12,42 +12,42 @@
   "#P8U2CG8GL": {
     "nome": "cho_cho",
     "cargo": "admin",
-    "trofeus": 47
+    "trofeus": 254
+  },
+  "#8QV2VGU9": {
+    "nome": "Daniel",
+    "cargo": "member",
+    "trofeus": 100
+  },
+  "#Y82V8U22L": {
+    "nome": "FlavioFGD",
+    "cargo": "member",
+    "trofeus": 92
   },
   "#LJ0PC2C0G": {
     "nome": "Gui",
     "cargo": "admin",
     "trofeus": 83
   },
-  "#8QV2VGU9": {
-    "nome": "Daniel",
-    "cargo": "member",
-    "trofeus": 74
-  },
-  "#Y82V8U22L": {
-    "nome": "FlavioFGD",
-    "cargo": "member",
-    "trofeus": 49
-  },
   "#PQQ8YLGYR": {
     "nome": "s0n",
     "cargo": "coLeader",
-    "trofeus": 87
+    "trofeus": 104
   },
   "#L9LJYGVG9": {
     "nome": "thiagork",
     "cargo": "admin",
-    "trofeus": 25
+    "trofeus": 51
   },
   "#GPPRJPUUC": {
     "nome": "Ruanzinho",
     "cargo": "member",
-    "trofeus": 332
+    "trofeus": 372
   },
   "#2YVP9VC80": {
     "nome": "joao",
     "cargo": "member",
-    "trofeus": 265
+    "trofeus": 305
   },
   "#PC99GUYLR": {
     "nome": "Luck",
@@ -57,12 +57,12 @@
   "#QPL9PJRV8": {
     "nome": "CACHORRO LOUCO",
     "cargo": "member",
-    "trofeus": 73
+    "trofeus": 103
   },
   "#929V00Q82": {
     "nome": "king farm",
     "cargo": "admin",
-    "trofeus": 56
+    "trofeus": 67
   },
   "#LR8YYR8CP": {
     "nome": "Gusttavo",
@@ -72,27 +72,27 @@
   "#L9RYR8YYP": {
     "nome": "LUFFY7",
     "cargo": "admin",
-    "trofeus": 324
+    "trofeus": 387
   },
   "#8VUUQQ22U": {
     "nome": "Tiago Pinto",
     "cargo": "member",
-    "trofeus": 151
-  },
-  "#QU8Y0Q0P9": {
-    "nome": "YumaX",
-    "cargo": "member",
-    "trofeus": 116
+    "trofeus": 283
   },
   "#QYYJ8VLJ8": {
     "nome": "rango",
     "cargo": "member",
-    "trofeus": 68
+    "trofeus": 206
+  },
+  "#QU8Y0Q0P9": {
+    "nome": "YumaX",
+    "cargo": "member",
+    "trofeus": 143
   },
   "#YYRJ2Y9JP": {
     "nome": "<SAIMYRIM>♤♧",
     "cargo": "admin",
-    "trofeus": 58
+    "trofeus": 107
   },
   "#LV90Y9989": {
     "nome": "PEDROFZ",
@@ -103,6 +103,11 @@
     "nome": "Ellys",
     "cargo": "member",
     "trofeus": 66
+  },
+  "#R92PJLCCQ": {
+    "nome": "amanda",
+    "cargo": "coLeader",
+    "trofeus": 15
   },
   "#GR0J9QRV0": {
     "nome": "POSEIDON011",
@@ -119,15 +124,10 @@
     "cargo": "member",
     "trofeus": 0
   },
-  "#R92PJLCCQ": {
-    "nome": "amanda",
-    "cargo": "coLeader",
-    "trofeus": 0
-  },
   "#20G0YCJL8": {
     "nome": "phsandes",
     "cargo": "member",
-    "trofeus": 53
+    "trofeus": 273
   },
   "#GQRRPCJJR": {
     "nome": "__D__",
@@ -167,7 +167,7 @@
   "#88YGL2QJ8": {
     "nome": "Smigow 2",
     "cargo": "member",
-    "trofeus": 8
+    "trofeus": 57
   },
   "#QRVYPYRLG": {
     "nome": "vbbshe",
@@ -186,11 +186,6 @@
   },
   "#28UJVCUJR": {
     "nome": "Lucas",
-    "cargo": "member",
-    "trofeus": 0
-  },
-  "#QU0LCRCQC": {
-    "nome": "alex:)",
     "cargo": "member",
     "trofeus": 0
   },
