@@ -2,16 +2,16 @@
   "#GCRULLGP2": {
     "nome": "heenri",
     "cargo": "coLeader",
-    "trofeus": 0
-  },
-  "#PUGCC8Q80": {
-    "nome": "■■■■FÉ■■■■",
-    "cargo": "member",
-    "trofeus": 0
+    "trofeus": 8
   },
   "#P8U2CG8GL": {
     "nome": "cho_cho",
     "cargo": "admin",
+    "trofeus": 21
+  },
+  "#PUGCC8Q80": {
+    "nome": "■■■■FÉ■■■■",
+    "cargo": "member",
     "trofeus": 0
   },
   "#Y82V8U22L": {
@@ -19,25 +19,35 @@
     "cargo": "member",
     "trofeus": 0
   },
+  "#LJ0PC2C0G": {
+    "nome": "Gui",
+    "cargo": "admin",
+    "trofeus": 20
+  },
   "#8QV2VGU9": {
     "nome": "Daniel",
     "cargo": "member",
     "trofeus": 0
   },
-  "#LJ0PC2C0G": {
-    "nome": "Gui",
-    "cargo": "admin",
-    "trofeus": 0
-  },
-  "#PQQ8YLGYR": {
-    "nome": "s0n",
-    "cargo": "coLeader",
-    "trofeus": 0
+  "#2YVP9VC80": {
+    "nome": "joao",
+    "cargo": "member",
+    "trofeus": 210
   },
   "#929V00Q82": {
     "nome": "king farm",
     "cargo": "admin",
-    "trofeus": 0
+    "trofeus": 27
+  },
+  "#PQQ8YLGYR": {
+    "nome": "s0n",
+    "cargo": "coLeader",
+    "trofeus": 17
+  },
+  "#L9LJYGVG9": {
+    "nome": "thiagork",
+    "cargo": "admin",
+    "trofeus": 11
   },
   "#QPL9PJRV8": {
     "nome": "CACHORRO LOUCO",
@@ -49,44 +59,34 @@
     "cargo": "member",
     "trofeus": 0
   },
-  "#L9LJYGVG9": {
-    "nome": "thiagork",
-    "cargo": "admin",
-    "trofeus": 0
-  },
   "#GPPRJPUUC": {
     "nome": "Ruanzinho",
     "cargo": "member",
     "trofeus": 0
   },
-  "#2YVP9VC80": {
-    "nome": "joao",
+  "#8VUUQQ22U": {
+    "nome": "Tiago Pinto",
     "cargo": "member",
-    "trofeus": 0
+    "trofeus": 68
   },
   "#L9RYR8YYP": {
     "nome": "LUFFY7",
     "cargo": "admin",
-    "trofeus": 0
+    "trofeus": 8
   },
   "#LR8YYR8CP": {
     "nome": "Gusttavo",
     "cargo": "admin",
     "trofeus": 0
   },
-  "#8VUUQQ22U": {
-    "nome": "Tiago Pinto",
+  "#QYYJ8VLJ8": {
+    "nome": "rango",
     "cargo": "member",
-    "trofeus": 0
+    "trofeus": 29
   },
   "#YYRJ2Y9JP": {
     "nome": "<SAIMYRIM>♤♧",
     "cargo": "admin",
-    "trofeus": 0
-  },
-  "#QYYJ8VLJ8": {
-    "nome": "rango",
-    "cargo": "member",
     "trofeus": 0
   },
   "#LV90Y9989": {
@@ -109,14 +109,14 @@
     "cargo": "member",
     "trofeus": 0
   },
-  "#GR0J9QRV0": {
-    "nome": "POSEIDON011",
-    "cargo": "leader",
-    "trofeus": 0
-  },
   "#LCUQL008G": {
     "nome": "Lanzoka",
     "cargo": "member",
+    "trofeus": 18
+  },
+  "#GR0J9QRV0": {
+    "nome": "POSEIDON011",
+    "cargo": "leader",
     "trofeus": 0
   },
   "#80YCQJQYJ": {
