@@ -7,7 +7,7 @@
   "#P8U2CG8GL": {
     "nome": "cho_cho",
     "cargo": "admin",
-    "trofeus": 21
+    "trofeus": 41
   },
   "#PUGCC8Q80": {
     "nome": "■■■■FÉ■■■■",
@@ -17,17 +17,17 @@
   "#Y82V8U22L": {
     "nome": "FlavioFGD",
     "cargo": "member",
-    "trofeus": 0
+    "trofeus": 14
   },
   "#LJ0PC2C0G": {
     "nome": "Gui",
     "cargo": "admin",
-    "trofeus": 20
+    "trofeus": 49
   },
   "#8QV2VGU9": {
     "nome": "Daniel",
     "cargo": "member",
-    "trofeus": 0
+    "trofeus": 12
   },
   "#2YVP9VC80": {
     "nome": "joao",
@@ -37,7 +37,12 @@
   "#929V00Q82": {
     "nome": "king farm",
     "cargo": "admin",
-    "trofeus": 27
+    "trofeus": 56
+  },
+  "#PC99GUYLR": {
+    "nome": "Luck",
+    "cargo": "member",
+    "trofeus": 42
   },
   "#PQQ8YLGYR": {
     "nome": "s0n",
@@ -54,11 +59,6 @@
     "cargo": "member",
     "trofeus": 0
   },
-  "#PC99GUYLR": {
-    "nome": "Luck",
-    "cargo": "member",
-    "trofeus": 0
-  },
   "#GPPRJPUUC": {
     "nome": "Ruanzinho",
     "cargo": "member",
@@ -69,35 +69,35 @@
     "cargo": "member",
     "trofeus": 68
   },
+  "#LR8YYR8CP": {
+    "nome": "Gusttavo",
+    "cargo": "admin",
+    "trofeus": 10
+  },
   "#L9RYR8YYP": {
     "nome": "LUFFY7",
     "cargo": "admin",
     "trofeus": 8
   },
-  "#LR8YYR8CP": {
-    "nome": "Gusttavo",
-    "cargo": "admin",
-    "trofeus": 0
+  "#LV90Y9989": {
+    "nome": "PEDROFZ",
+    "cargo": "member",
+    "trofeus": 30
   },
   "#QYYJ8VLJ8": {
     "nome": "rango",
     "cargo": "member",
     "trofeus": 29
   },
-  "#YYRJ2Y9JP": {
-    "nome": "<SAIMYRIM>♤♧",
-    "cargo": "admin",
-    "trofeus": 0
-  },
-  "#LV90Y9989": {
-    "nome": "PEDROFZ",
-    "cargo": "member",
-    "trofeus": 0
-  },
   "#QU8Y0Q0P9": {
     "nome": "YumaX",
     "cargo": "member",
-    "trofeus": 0
+    "trofeus": 28
+  },
+  "#YYRJ2Y9JP": {
+    "nome": "<SAIMYRIM>♤♧",
+    "cargo": "admin",
+    "trofeus": 19
   },
   "#R92PJLCCQ": {
     "nome": "amanda",
@@ -129,6 +129,11 @@
     "cargo": "member",
     "trofeus": 0
   },
+  "#8QRCGG99P": {
+    "nome": "Calahgar d'toll",
+    "cargo": "member",
+    "trofeus": 27
+  },
   "#GQRRPCJJR": {
     "nome": "__D__",
     "cargo": "member",
@@ -136,11 +141,6 @@
   },
   "#LURPQVULL": {
     "nome": "diego",
-    "cargo": "member",
-    "trofeus": 0
-  },
-  "#8QRCGG99P": {
-    "nome": "Calahgar d'toll",
     "cargo": "member",
     "trofeus": 0
   },
@@ -167,7 +167,7 @@
   "#GRPLGPV20": {
     "nome": "menor kazim",
     "cargo": "member",
-    "trofeus": 0
+    "trofeus": 12
   },
   "#QRVYPYRLG": {
     "nome": "vbbshe",
