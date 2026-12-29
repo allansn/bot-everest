@@ -44,6 +44,11 @@
     "cargo": "admin",
     "trofeus": 0
   },
+  "#LCUQL008G": {
+    "nome": "Lanzoka",
+    "cargo": "member",
+    "trofeus": 17
+  },
   "#PQQ8YLGYR": {
     "nome": "s0n",
     "cargo": "coLeader",
@@ -52,11 +57,6 @@
   "#929V00Q82": {
     "nome": "king farm",
     "cargo": "admin",
-    "trofeus": 0
-  },
-  "#LCUQL008G": {
-    "nome": "Lanzoka",
-    "cargo": "member",
     "trofeus": 0
   },
   "#R92PJLCCQ": {
@@ -92,7 +92,7 @@
   "#GRPLGPV20": {
     "nome": "menor kazim",
     "cargo": "member",
-    "trofeus": 0
+    "trofeus": 8
   },
   "#QRVYPYRLG": {
     "nome": "vbbshe",
