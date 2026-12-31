@@ -12,7 +12,7 @@
   "#P8U2CG8GL": {
     "nome": "cho_cho",
     "cargo": "admin",
-    "trofeus": 191
+    "trofeus": 217
   },
   "#8QV2VGU9": {
     "nome": "Daniel",
@@ -24,13 +24,13 @@
     "cargo": "admin",
     "trofeus": 112
   },
-  "#Y82V8U22L": {
-    "nome": "FlavioFGD",
-    "cargo": "member",
-    "trofeus": 0
-  },
   "#2YVP9VC80": {
     "nome": "joao",
+    "cargo": "member",
+    "trofeus": 329
+  },
+  "#Y82V8U22L": {
+    "nome": "FlavioFGD",
     "cargo": "member",
     "trofeus": 0
   },
